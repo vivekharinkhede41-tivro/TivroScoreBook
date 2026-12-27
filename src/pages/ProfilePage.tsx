@@ -3,6 +3,7 @@ import { Check, Trash2, Users } from 'lucide-react';
 import { AppShell } from '../components/common/AppShell';
 import { QuickAddPlayer } from '../components/common/QuickAddPlayer';
 import { StorageSettingsCard } from '../components/storage/StorageSettingsCard';
+import { AboutFeedbackCard } from '../components/profile/AboutFeedbackCard';
 import { useScorebook } from '../context/ScorebookContext';
 import { generateId } from '../utils/scoringEngine';
 
@@ -207,6 +208,9 @@ export function ProfilePage() {
 
         {/* Storage & Saved Records Manager */}
         <StorageSettingsCard />
+
+        {/* About & Feedback / Help */}
+        <AboutFeedbackCard />
       </div>
     </AppShell>
   );
