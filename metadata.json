@@ -1,0 +1,6 @@
+{
+  "name": "Smart Cricket Scorebook",
+  "description": "Mobile-first cricket scoring web application for local village cricket tournaments in India with automatic calculations, live scoreboards, and full scorecards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
